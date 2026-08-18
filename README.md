@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/rm-mayankmishra/LeetHub/tree/main/0001-two-sum/) | Easy |
 | [0035-search-insert-position](https://github.com/rm-mayankmishra/LeetHub/tree/main/0035-search-insert-position/) | Easy |
+| [0066-plus-one](https://github.com/rm-mayankmishra/LeetHub/tree/main/0066-plus-one/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -24,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/rm-mayankmishra/LeetHub/tree/main/0002-add-two-numbers/) | Medium |
+| [0066-plus-one](https://github.com/rm-mayankmishra/LeetHub/tree/main/0066-plus-one/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
