@@ -26,8 +26,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/rm-mayankmishra/LeetHub/tree/main/0002-add-two-numbers/) | Medium |
 | [0066-plus-one](https://github.com/rm-mayankmishra/LeetHub/tree/main/0066-plus-one/) | Easy |
+| [0509-fibonacci-number](https://github.com/rm-mayankmishra/LeetHub/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/rm-mayankmishra/LeetHub/tree/main/0002-add-two-numbers/) | Medium |
+| [0509-fibonacci-number](https://github.com/rm-mayankmishra/LeetHub/tree/main/0509-fibonacci-number/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/rm-mayankmishra/LeetHub/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/rm-mayankmishra/LeetHub/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
