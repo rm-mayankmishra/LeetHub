@@ -13,7 +13,7 @@ class Solution {
             i++;
         }
 
-        return i ==n-1;
+        return i == n-1;
 
 
     }
