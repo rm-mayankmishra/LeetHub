@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0035-search-insert-position](https://github.com/rm-mayankmishra/LeetHub/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/rm-mayankmishra/LeetHub/tree/main/0066-plus-one/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rm-mayankmishra/LeetHub/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rm-mayankmishra/LeetHub/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0896-monotonic-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0896-monotonic-array/) | Easy |
 | [0941-valid-mountain-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0941-valid-mountain-array/) | Easy |
 ## Hash Table
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rm-mayankmishra/LeetHub/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rm-mayankmishra/LeetHub/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/rm-mayankmishra/LeetHub/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -84,4 +86,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rm-mayankmishra/LeetHub/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rm-mayankmishra/LeetHub/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 <!---LeetCode Topics End-->
