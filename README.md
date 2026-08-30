@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/rm-mayankmishra/LeetHub/tree/main/0001-two-sum/) | Easy |
 | [0035-search-insert-position](https://github.com/rm-mayankmishra/LeetHub/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/rm-mayankmishra/LeetHub/tree/main/0066-plus-one/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rm-mayankmishra/LeetHub/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0896-monotonic-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0896-monotonic-array/) | Easy |
 | [0941-valid-mountain-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0941-valid-mountain-array/) | Easy |
 ## Hash Table
@@ -37,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rm-mayankmishra/LeetHub/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0509-fibonacci-number](https://github.com/rm-mayankmishra/LeetHub/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
