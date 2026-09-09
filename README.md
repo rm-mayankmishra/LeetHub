@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/rm-mayankmishra/LeetHub/tree/main/0001-two-sum/) | Easy |
 | [0035-search-insert-position](https://github.com/rm-mayankmishra/LeetHub/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/rm-mayankmishra/LeetHub/tree/main/0066-plus-one/) | Easy |
+| [0088-merge-sorted-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rm-mayankmishra/LeetHub/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rm-mayankmishra/LeetHub/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0189-rotate-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0189-rotate-array/) | Medium |
@@ -69,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rm-mayankmishra/LeetHub/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0088-merge-sorted-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0088-merge-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/rm-mayankmishra/LeetHub/tree/main/0283-move-zeroes/) | Easy |
 ## String
@@ -95,4 +97,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rm-mayankmishra/LeetHub/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0088-merge-sorted-array/) | Easy |
 <!---LeetCode Topics End-->
