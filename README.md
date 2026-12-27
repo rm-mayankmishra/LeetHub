@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0088-merge-sorted-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rm-mayankmishra/LeetHub/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rm-mayankmishra/LeetHub/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rm-mayankmishra/LeetHub/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/rm-mayankmishra/LeetHub/tree/main/0283-move-zeroes/) | Easy |
 | [0896-monotonic-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0896-monotonic-array/) | Easy |
@@ -26,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/rm-mayankmishra/LeetHub/tree/main/0035-search-insert-position/) | Easy |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rm-mayankmishra/LeetHub/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rm-mayankmishra/LeetHub/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0088-merge-sorted-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0088-merge-sorted-array/) | Easy |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/rm-mayankmishra/LeetHub/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/rm-mayankmishra/LeetHub/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/rm-mayankmishra/LeetHub/tree/main/0977-squares-of-a-sorted-array/) | Easy |
